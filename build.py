@@ -37,8 +37,8 @@ SITE = "https://anonthedev.xyz"
 POSTS = ROOT / "posts"
 BLOG = ROOT / "blog"
 RESUME = "https://drive.google.com/file/d/19a5pm2cy9TrVS72FmJt1GjBqxsj1Bj41/view?usp=sharing"
-OG_ALT = "Pranav Kumar. hey, i'm pranav. i engineer applied ai systems."
-FOOTER = "© 2026 pranav kumar · built in india · updated november 2026"
+OG_ALT = "Pranav Kumar. hey, i'm pranav. i build applied ai systems."
+FOOTER = "© 2026 pranav kumar · built in india · updated december 2026"
 MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
 
 LIST_RE = re.compile(r"^( *)([-*]|\d+\.)\s+(\S.*)$")
@@ -671,7 +671,7 @@ def write_blog(posts: list[Post]) -> None:
     else:
         listing = '        <p class="empty-note">nothing posted yet.</p>'
 
-    description = "Notes on retrieval, queues, and the infrastructure under LLMs."
+    description = "Notes on retrieval, agents, evals, and building AI apps."
     graph: dict = {
         "@context": "https://schema.org",
         "@type": "Blog",
@@ -691,7 +691,7 @@ def write_blog(posts: list[Post]) -> None:
     body = f"""      <section class="hero" aria-labelledby="writing-heading">
         <p class="eyebrow">pranav kumar · notes</p>
         <h1 id="writing-heading">writing.</h1>
-        <p class="lede">notes on retrieval, queues, and the infrastructure under llms.</p>
+        <p class="lede">notes on retrieval, agents, evals, and building ai apps.</p>
 {listing}
       </section>"""
     write_if_changed(
@@ -773,7 +773,7 @@ def write_feed(posts: list[Post]) -> None:
   <channel>
     <title>Pranav Kumar</title>
     <link>{SITE}/blog/</link>
-    <description>Notes on retrieval, queues, and the infrastructure under LLMs.</description>
+    <description>Notes on retrieval, agents, evals, and building AI apps.</description>
     <language>en</language>
 {last}{chr(10).join(items)}
   </channel>

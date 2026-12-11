@@ -1,32 +1,32 @@
 # Pranav Kumar
 
-> Pranav Kumar is an applied AI and GenAI engineer in India. He specializes in retrieval pipelines, AI agents, and the infrastructure required to run LLMs reliably in production. He is open to new work.
+> Pranav Kumar is an applied AI engineer in India. He builds AI agents, retrieval pipelines, evals, and full-stack AI apps. He is open to applied AI and full-stack roles.
 
-Pranav Kumar (anonthedev) engineers applied AI systems. The core of his work involves building background processing queues, evaluating model performance, and designing robust architectures for GenAI applications. Email anonthedev.js@gmail.com. Resume: https://drive.google.com/file/d/19a5pm2cy9TrVS72FmJt1GjBqxsj1Bj41/view?usp=sharing
+Pranav Kumar (anonthedev) builds applied AI systems—agents, retrieval pipelines, and evals shipped as full-stack web and desktop apps. Email anonthedev.js@gmail.com. Resume: https://drive.google.com/file/d/19a5pm2cy9TrVS72FmJt1GjBqxsj1Bj41/view?usp=sharing
 
 ## Selected work
 
-- [Athel](https://github.com/anonthedev/athel): Local deep research agent. You edit the drafted questions. It searches the web, reads pages and PDFs, and saves the report on disk. PDF text is ranked by embedding and the extractor sees the top 12 passages. On a labeled set, the target fact held on 24 of 25 papers. Python, LangGraph, FastAPI, Electron. 2026.
-- [OpenRabbit](https://github.com/anonthedev/openrabbit): Self-hosted GitHub App that reviews pull requests. It reads the diff, finds related code in the base commit, and posts a comment on bugs, security issues, and duplicated logic. A small safe fix is posted as a GitHub suggestion. A clean diff gets a short note. Tree-sitter symbols from the base commit are embedded in sqlite-vec, and the review pulls the nearest 5. TypeScript, OpenRouter. 2026.
-- [Slayshot](https://slayshot.xyz): Turned a long video or a YouTube link into a vertical clip with word-timed captions. Transcription found the words, moment scoring picked sections that can stand alone, and active-speaker detection reframed the shot. The hosted product is shut down. Source: [omenclip](https://github.com/anonthedev/omenclip). Next.js, Supabase, Python, Modal, Inngest.
-- [Readica](https://readica.pro/): Library for research PDFs. Upload a paper or save one from search, tag it, and mark whether you have read it. Search and highlights live in the reader, and notes stay on that paper. You can ask for papers on a topic and add the ones you want. Source: [github.com/anonthedev/readica](https://github.com/anonthedev/readica). Next.js, Supabase, Node.js, PDF-lib, Tiptap. 2024–present.
+- [Athel](https://github.com/anonthedev/athel): Local deep-research agent built with LangGraph and FastAPI, wrapped in an Electron app. You steer the research plan, and it pulls from the web, PubMed, Reddit, and Substack before writing a report to disk. PDF passages are ranked by embedding (top 12 only)—on a labeled eval set, the target fact held on 24/25 papers, the extractor dropped decoys on 12/13 pages, and the checklist scored 10/10. Python, LangGraph, FastAPI, Electron. 2026.
+- [OpenRabbit](https://github.com/anonthedev/openrabbit): Self-hosted GitHub App for automated pull request reviews. Parses the base commit with tree-sitter, embeds symbols in sqlite-vec, and retrieves the 5 nearest chunks for context before commenting on bugs, security issues, and duplicated logic, posting small fixes as inline GitHub suggestions. Evaluated on 10 planted bugs where a catch only counts if it names the exact line and failure, separate from style nits. TypeScript, tree-sitter, sqlite-vec, OpenRouter. 2026.
+- [Slayshot](https://slayshot.xyz): Automated AI video pipeline shipped as a Next.js web app. Turned podcasts and YouTube links into vertical clips with word-timed captions by chaining transcription, LLM moment scoring, and an active-speaker model (LR-ASD) on Modal, orchestrated with Inngest jobs. The hosted app is shut down; the open-source pipeline lives in [omenclip](https://github.com/anonthedev/omenclip). Next.js, Supabase, Python, Modal, Inngest.
+- [Readica](https://readica.pro/): Full-stack research paper workspace with an AI agent that discovers and adds papers on any topic, paired with a custom PDF reader supporting in-document search, highlights, and Tiptap notes. Source: [github.com/anonthedev/readica](https://github.com/anonthedev/readica). Next.js, Supabase, Node.js, PDF-lib, Tiptap. 2024–present.
 
 ## Experience
 
-- Unusals, Software Engineering Intern, Jul 2025–Aug 2025. Built video-generation pipelines in NestJS. A structured cache on the job path cut processing latency by 50%. Ran OpenAI SDK calls as stages in the same render job. Built a React and Electron node editor that wrote graph edits into the running job.
-- 1811 Labs, Frontend Intern, May 2025–Jun 2025. Built a Plasmo extension for a YouTube transcription product and reused the web app's auth session. Wired media-generation screens to TanStack Query, with live updates from Supabase Realtime.
-- Composio, Software Development Engineer Intern, Apr 2024–Aug 2024. Added Cloudflare AI and the Vercel AI SDK as providers in the core JavaScript SDK, behind one client for model calls. Built the internal Next.js component library in Storybook.
+- Unusals, AI Engineer, Jul 2025–Aug 2025. Built video-generation pipelines in NestJS; a structured cache on the job path cut processing latency by 50%. Integrated OpenAI SDK calls directly into the video render pipeline as job stages. Built a React + Electron node editor mapping each pipeline stage to a node and syncing live graph edits into running jobs.
+- 1811 Labs, Frontend Intern, May 2025–Jun 2025. Built a Plasmo browser extension for a YouTube transcription product, reusing the web app's auth session inside it. Built media-generation workflows with TanStack Query and live progress updates over Supabase Realtime.
+- Composio, Software Development Engineer Intern, Apr 2024–Aug 2024. Added Cloudflare AI and Vercel AI SDK providers to the core JavaScript SDK, unifying model calls behind one client. Built the internal Next.js component library in Storybook, with shared components used across the product UI.
 
 ## Toolkit
 
 - Languages: Python, TypeScript, JavaScript
-- GenAI: LangGraph, OpenAI SDK, Vercel AI SDK, embeddings
-- Frameworks: FastAPI, Next.js, React, Electron, NestJS
-- Data and infra: PostgreSQL, Supabase, sqlite-vec, Modal, Inngest
+- AI: LangGraph, OpenAI SDK, Vercel AI SDK, embeddings, sqlite-vec
+- Backend: FastAPI, NestJS, Node.js, PostgreSQL, Supabase, Modal, Inngest
+- Frontend: React, Next.js, Electron, TanStack Query, Tiptap
 
 ## Writing
 
-Notes on retrieval, queues, and running LLMs: https://anonthedev.xyz/blog/
+Notes on retrieval, agents, evals, and building AI apps: https://anonthedev.xyz/blog/
 
 <!-- writing-posts:start -->
 - [What is IVF?](https://anonthedev.xyz/blog/ivf-explained/): IVF stands for inverted file. It speeds up vector search by skipping most of the vectors.
