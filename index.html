@@ -64,7 +64,7 @@
             "url": "https://anonthedev.xyz/",
             "name": "Pranav Kumar | Applied AI Engineer",
             "description": "Applied AI engineer building agents, retrieval pipelines, evals, and full-stack AI apps.",
-            "dateModified": "2026-12-11",
+            "dateModified": "2026-12-26",
             "primaryImageOfPage": {
               "@type": "ImageObject",
               "url": "https://anonthedev.xyz/og.png",
@@ -112,6 +112,25 @@
                 "position": 1,
                 "item": {
                   "@type": "SoftwareSourceCode",
+                  "name": "EloTwin",
+                  "description": "AI chess twin web app running Maia-3 locally in the browser via ONNX Runtime. In the accompanying paper (A Few Hundred Kilobytes of You), EloTwin's rank-8 LoRA adapters beat Maia-2, Maia4All, and stock Maia-3 on Maia4All's 110-player cohort: 58.17% top-1 and 3.514 perplexity (110/110 players improved) in ~854 KB fp16.",
+                  "programmingLanguage": ["TypeScript", "Python"],
+                  "codeRepository": "https://github.com/anonthedev/elotwin",
+                  "url": "https://elotwin.vercel.app",
+                  "author": { "@id": "https://anonthedev.xyz/#pranav" },
+                  "subjectOf": {
+                    "@type": "ScholarlyArticle",
+                    "name": "A Few Hundred Kilobytes of You: Per-player LoRA for human chess move prediction",
+                    "url": "https://github.com/anonthedev/elotwin/blob/main/paper/main.pdf",
+                    "author": { "@id": "https://anonthedev.xyz/#pranav" }
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "SoftwareSourceCode",
                   "name": "Athel",
                   "description": "Local deep-research agent built with LangGraph and FastAPI, wrapped in an Electron app. Ranks PDF passages by embedding (top 12); on a labeled eval set, the target fact held on 24/25 papers, the extractor dropped decoys on 12/13 pages, and the checklist scored 10/10.",
                   "programmingLanguage": "Python",
@@ -121,7 +140,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 2,
+                "position": 3,
                 "item": {
                   "@type": "SoftwareSourceCode",
                   "name": "OpenRabbit",
@@ -133,7 +152,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 3,
+                "position": 4,
                 "item": {
                   "@type": "SoftwareSourceCode",
                   "name": "Slayshot",
@@ -146,7 +165,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 4,
+                "position": 5,
                 "item": {
                   "@type": "SoftwareSourceCode",
                   "name": "Readica",
@@ -205,7 +224,7 @@
         <dl class="status">
           <div class="status-row">
             <dt>building</dt>
-            <dd>athel, a deep-research agent. openrabbit, a pr reviewer.</dd>
+            <dd>elotwin, ai chess twins + lora paper. <a target="_blank" rel="noopener noreferrer" href="https://hush.anonthedev.xyz">hush</a>, an android distraction blocker.</dd>
           </div>
           <div class="status-row">
             <dt>into</dt>
@@ -246,6 +265,58 @@
         <h2 id="work-heading" class="section-title">what i've built.</h2>
 
         <ol class="projects">
+          <li class="project">
+            <div class="project-head">
+              <h3 class="project-title">elotwin</h3>
+              <span class="project-meta">chess ai + paper · 2026</span>
+            </div>
+            <p class="project-stack">
+              Next.js · TypeScript · ONNX Runtime · PyTorch · Modal
+            </p>
+            <p class="project-desc">
+              play against an ai chess twin modeled on any lichess or chess.com
+              player's style, running locally via onnx runtime. in the paper,
+              <a
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://github.com/anonthedev/elotwin/blob/main/paper/main.pdf"
+                >a few hundred kilobytes of you</a
+              >,
+              <strong
+                >elotwin's rank-8 lora adapters beat maia-2, maia4all, and stock
+                maia-3</strong
+              >
+              on maia4all's 110-player cohort—<strong>58.17% top-1</strong> and
+              3.514 perplexity (110/110 improved) in ~854 kb fp16.
+            </p>
+            <p class="links">
+              <a
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://github.com/anonthedev/elotwin"
+                >github</a
+              >
+              <a
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://github.com/anonthedev/elotwin/blob/main/paper/main.pdf"
+                >paper</a
+              >
+              <a
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://elotwin.vercel.app"
+                >elotwin.vercel.app</a
+              >
+              <a
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://elotwin-benchmark.vercel.app"
+                >benchmark</a
+              >
+            </p>
+          </li>
+
           <li class="project">
             <div class="project-head">
               <h3 class="project-title">athel</h3>
