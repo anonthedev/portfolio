@@ -14,7 +14,7 @@ Pranav Kumar (anonthedev) builds applied AI systems—agents, retrieval pipeline
 
 ## Experience
 
-- Unusals, AI Engineer, Jul 2025–Aug 2025. Built video-generation pipelines in NestJS; a structured cache on the job path cut processing latency by 50%. Integrated OpenAI SDK calls directly into the video render pipeline as job stages. Built a React + Electron node editor mapping each pipeline stage to a node and syncing live graph edits into running jobs.
+- Little Unusual, AI Engineer, Jul 2025–Aug 2025. Built video-generation pipelines in NestJS; a structured cache on the job path cut processing latency by 50%. Integrated OpenAI SDK calls directly into the video render pipeline as job stages. Built a React + Electron node editor mapping each pipeline stage to a node and syncing live graph edits into running jobs.
 - 1811 Labs, Frontend Intern, May 2025–Jun 2025. Built a Plasmo browser extension for a YouTube transcription product, reusing the web app's auth session inside it. Built media-generation workflows with TanStack Query and live progress updates over Supabase Realtime.
 - Composio, Software Development Engineer Intern, Apr 2024–Aug 2024. Added Cloudflare AI and Vercel AI SDK providers to the core JavaScript SDK, unifying model calls behind one client. Built the internal Next.js component library in Storybook, with shared components used across the product UI.
 
